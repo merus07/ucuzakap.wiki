@@ -40,6 +40,9 @@ Kişilerin satın aldıklarını ürünleri, gönderimden teslime kadar izleyebi
 
 [Kullanım Senaryosu Şablonu.pdf](https://github.com/merus07/ucuzakap/files/11284985/Kullanim.Senaryosu.Sablonu.pdf)
 
+
+[Use Case Son Şablon.pdf](https://github.com/merus07/ucuzakap/files/11287483/Use.Case.Son.Sablon.pdf)
+
 [Use Case.pdf](https://github.com/merus07/ucuzakap/files/11284994/Use.Case.pdf)
 
 [Diyagram.pdf](https://github.com/merus07/ucuzakap/files/11284995/Diyagram.pdf)
